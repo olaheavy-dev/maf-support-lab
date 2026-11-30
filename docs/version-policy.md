@@ -45,5 +45,4 @@ Pinned around upstream gaps, rather than held:
 
 | Setting | Why | Remove when |
 | --- | --- | --- |
-| `minimatch` override to 11.0.8 | GHSA-g3hv-75wg-m249; `typescript-eslint` still depends on `minimatch ^10` | `typescript-eslint` depends on `minimatch >=11.0.1` |
 | `openapi-typescript` allowed on TypeScript 6 | Its `typescript ^5` peer range is stale; it generates the contract types byte-identically on 6, and CI diffs them | Its range includes 6 |
