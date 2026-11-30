@@ -29,7 +29,7 @@ Plain Markdown, read on GitHub: no site and no build. Every page under `docs/` i
 
 | Decision | Status |
 | --- | --- |
-| [0001 - Version baseline and model provider](decisions/0001-version-baseline.md) | current: .NET 11, MAF 1.28.0 / 1.25.0, Aspire 13.6.5, `claude-haiku-5-5` |
+| [0001 - Version baseline and model provider](decisions/0001-version-baseline.md) | current: .NET 11, MAF 1.28.0 / 1.26.0, Aspire 13.6.5, `claude-haiku-5-5` |
 | [0002 - Code layout](decisions/0002-code-layout.md) | current |
 | [0003 - Durable state and idempotent writes](decisions/0003-state-and-idempotency.md) | current |
 | [0004 - SDK comparison](decisions/0004-sdk-comparison.md) | current |

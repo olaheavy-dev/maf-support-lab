@@ -41,13 +41,13 @@ Not selected: `Microsoft.Agents.AI.OpenAI` and `Microsoft.Extensions.AI.OpenAI` 
 
 | Package | Version | Status |
 | --- | --- | --- |
-| agent-framework-core | 1.25.0 | Stable. Install core plus the specific integrations; **not** the `agent-framework` meta-package, which pulls `core[all]` and many beta integrations. |
-| agent-framework-anthropic | 1.0.0b261106 | **Prerelease, unavoidable**: the only MAF Claude integration for Python; no stable release exists. |
-| anthropic (Python SDK) | 1.17.0 | Latest 1.x. **Not** the latest overall (2.8.0 when rechecked), because agent-framework-anthropic requires `anthropic>=1.11.0,<2`. |
-| agent-framework-devui | 1.0.0b261106 | **Prerelease, unavoidable**: no stable release exists. Development only. |
+| agent-framework-core | 1.26.0 | Stable. Install core plus the specific integrations; **not** the `agent-framework` meta-package, which pulls `core[all]` and many beta integrations. |
+| agent-framework-anthropic | 1.0.0b261112 | **Prerelease, unavoidable**: the only MAF Claude integration for Python; no stable release exists. |
+| anthropic (Python SDK) | 2.8.0 | Latest. agent-framework-anthropic 1.0.0b261112 requires `anthropic>=1.11.0,<3`. |
+| agent-framework-devui | 1.0.0b261112 | **Prerelease, unavoidable**: no stable release exists. Development only. |
 | opentelemetry-sdk / exporter-otlp-proto-grpc | 1.45.2 | Stable. Added: OTLP over **gRPC** to Aspire (the owner's choice); brings `grpcio` 1.85.1, which ships a native cp315 wheel. **Not added:** `opentelemetry-instrumentation-fastapi` (0.66b2, prerelease), because FastAPI 0.162 has built-in, stable OpenTelemetry for HTTP spans and metrics, and adding both would duplicate them; nor `opentelemetry-instrumentation-logging` (prerelease), the suggested replacement for the SDK's `LoggingHandler`, which 1.45 deprecates. `support_agent/telemetry.py` has its own small handler on the stable logs API instead. |
 | jsonschema | 4.26.0 | Stable. The Python backend validates requests and triage output against the shared contract schemas. |
-| agent-framework-core (evaluations) | 1.25.0 | The same release as the backend, added to `evaluations/python` only, for MAF's local evaluation (`evaluate_agent`, `evaluate_workflow`, `LocalEvaluator`). Core only: the evaluated agent is scripted, so no provider integration is needed. The evaluation API is **experimental** in this release (ADR 0004). |
+| agent-framework-core (evaluations) | 1.26.0 | The same release as the backend, added to `evaluations/python` only, for MAF's local evaluation (`evaluate_agent`, `evaluate_workflow`, `LocalEvaluator`). Core only: the evaluated agent is scripted, so no provider integration is needed. The evaluation API is **experimental** in this release (ADR 0004). |
 | fastapi / uvicorn | 0.162.3 / 0.54.0 | Stable. The web framework, chosen by the owner (MAF's DevUI is built on FastAPI). |
 | pydantic / pydantic-settings | 2.14.3 / 2.16.2 | Stable. Contract models and validated settings. |
 | Dev tools: pytest, httpx, httpx2, ruff, pyright | 9.2.0, 0.28.1, 2.16.0, 0.17.4, 1.1.414 | Stable. pyright chosen by the owner (strict mode). httpx2 is the Anthropic SDK's own HTTP library; the tests use its `MockTransport` as a fake Anthropic API under the real SDK. |
@@ -98,7 +98,7 @@ A static review of the pinned course commits found:
 | First agent | Agent + tool call through the Anthropic `IChatClient` with the fake client; one opt-in live smoke check on `claude-haiku-5-5`; DevUI prerelease runs in Development only. |
 | Structured triage | .NET structured triage output with Claude; record any fallback. |
 | Session history | Session history preserves thinking blocks across turns. |
-| Python build | `uv lock` / `uv sync --locked` on Python 3.15.2 with core 1.25.0, anthropic integration b261106, anthropic 1.17.0; imports and fake-mode startup. |
+| Python build | `uv lock` / `uv sync --locked` on Python 3.15.2 with core 1.26.0, anthropic integration b261112, anthropic 2.8.0; imports and fake-mode startup. |
 
 ## Sources
 
