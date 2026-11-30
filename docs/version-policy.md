@@ -7,8 +7,8 @@ Planning snapshot checked 2026-11-09:
 | .NET MAF core, OpenAI, workflows | 1.28.0 | Released |
 | .NET DevUI | 1.28.0-preview.261106.1 | Preview |
 | .NET OpenAI hosting | 1.28.0-alpha.261106.1 | Alpha |
-| Python MAF/core | 1.25.0 | Released, Python 3.11+ |
-| Python DevUI | 1.0.0b261106 | Beta |
+| Python MAF/core | 1.26.0 | Released, Python 3.11+ |
+| Python DevUI | 1.0.0b261112 | Beta |
 
 Selection rule: use the latest stable release of every runtime, framework, and package. Use a prerelease only when no stable release of that component exists, and record the reason in the version-baseline decision. The current selection is in [0001-version-baseline](decisions/0001-version-baseline.md).
 

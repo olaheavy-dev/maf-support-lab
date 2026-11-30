@@ -19,12 +19,12 @@ The main application packages (versions as locked; the full list and the reasoni
 
 | Package | .NET | Python |
 | --- | --- | --- |
-| Microsoft Agent Framework | `Microsoft.Agents.AI` 1.28.0 (+ Workflows, Anthropic) | `agent-framework-core` 1.25.0 (+ `-anthropic`, `-devui` 1.0.0b261106) |
+| Microsoft Agent Framework | `Microsoft.Agents.AI` 1.28.0 (+ Workflows, Anthropic) | `agent-framework-core` 1.26.0 (+ `-anthropic`, `-devui` 1.0.0b261112) |
 | Web host | ASP.NET Core 11 | FastAPI 0.162.3, Uvicorn 0.54.0 |
-| Model SDK | `Anthropic` 13.8.0 | `anthropic` 1.17.0 |
+| Model SDK | `Anthropic` 13.8.0 | `anthropic` 2.8.0 |
 | Storage | `Microsoft.Data.Sqlite` 11.0.0 (pooled) | `sqlite3` (standard library) |
 | Telemetry | OpenTelemetry 1.21 | OpenTelemetry (locked in `uv.lock`) |
-| Evaluation (runner only) | `Microsoft.Extensions.AI.Evaluation` + `.Quality` + `.Reporting` 10.11.0 | `agent-framework-core` 1.25.0 |
+| Evaluation (runner only) | `Microsoft.Extensions.AI.Evaluation` + `.Quality` + `.Reporting` 10.11.0 | `agent-framework-core` 1.26.0 |
 
 NuGet packages are locked (`packages.lock.json`), Python is locked (`src/python/uv.lock`, `evaluations/python/uv.lock`), and so is the frontend (`frontend/pnpm-lock.yaml`). Docker is needed only for the frontend's screenshot tests.
 
