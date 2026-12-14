@@ -37,6 +37,7 @@ The latest-stable rule yields to compatibility: an upgrade waits while a tool or
 | Held | At | Waiting for | Since |
 | --- | --- | --- | --- |
 | Microsoft.Extensions.AI family | 10.x | Microsoft Agent Framework to depend on 11.x; then both move together (the owner's decision) | 2026-11-12 |
+| Anthropic C# SDK | 13.8.0 | `Microsoft.Agents.AI.Anthropic` to be compiled against Anthropic 13.x (1.29.0 still depends on 12.53.0). 13.14.0 makes the Agent Framework integration throw at runtime and fails 8 API tests | 2026-12-14 |
 | TypeScript | 6.0.x | `typescript-eslint` to accept TypeScript 7 | 2026-11-12 |
 | ESLint | 9.x | `eslint-config-next`'s plugins (`eslint-plugin-react`, `jsx-a11y`, `import`) to accept ESLint 10 | 2026-11-12 |
 | OpenTelemetry JS SDK (frontend) | SDK 2.x / 0.2xx, API 1.9.x | `@vercel/otel` to accept 3.x / 0.3xx (and `sdk-trace-base` 3.x to exist). The API moves with them: the 2.x SDK requires `@opentelemetry/api <1.10.0` | 2026-11-12 |

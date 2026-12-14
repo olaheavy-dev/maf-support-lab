@@ -51,6 +51,12 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "microsoft.extensions.ai.evaluation.console"
         update-types: ["version-update:semver-major"]
+      # Anthropic 13.14.0 refuses to run with Microsoft.Agents.AI.Anthropic, which is still compiled against
+      # Anthropic 12.53.0 (1.28.0 and 1.29.0): its major-version check throws AnthropicException and 8 API tests
+      # fail (maintenance run, 2026-12-14). 13.8.0 is the last version known to work. Remove this when a
+      # Microsoft.Agents.AI.Anthropic release depends on Anthropic 13.x.
+      - dependency-name: "Anthropic"
+        versions: [">13.8.0"]
   - package-ecosystem: dotnet-sdk
     # The SDK pinned in /global.json. Runtime moves (a new major) stay deliberate, reviewed changes.
     directory: /

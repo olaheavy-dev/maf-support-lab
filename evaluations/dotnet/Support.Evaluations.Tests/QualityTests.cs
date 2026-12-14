@@ -34,7 +34,7 @@ public sealed class QualityTests
         Assert.Equal(judge.Calls, run["budget"]!["judge_calls"]!.GetValue<int>());
         Assert.True(run["budget"]!["reserved_calls"]!.GetValue<int>() <= config.Budget.MaxModelCalls);
         Assert.Equal("claude-haiku-5-5", run["judge"]!["model"]!.GetValue<string>());
-        Assert.Equal("10.11.0", run["packages"]!["Microsoft.Extensions.AI.Evaluation.Quality"]!.GetValue<string>());
+        Assert.Equal("10.11.1", run["packages"]!["Microsoft.Extensions.AI.Evaluation.Quality"]!.GetValue<string>());
         Assert.True(run["judge_usage"]!["available"]!.GetValue<bool>());
         Assert.Equal(21 * 100, run["judge_usage"]!["input_tokens"]!.GetValue<long>());
         Assert.Contains("Single sample", run["uncertainty"]!.GetValue<string>(), StringComparison.Ordinal);
