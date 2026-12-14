@@ -20,7 +20,7 @@ Artifacts: `evaluation-results` (deterministic and native run documents, `compar
 
 1. **Run documents.** The evaluations write `evaluation-run` documents (one per backend, dataset and mode) and, for the live lane, an `evaluation-quality` document.
 2. **`report`** (`Support.Evaluations/Reporting/`) checks each document against its schema, maps it to Microsoft's `ScenarioRunResult`, and writes them to a `DiskBasedResultStore` under one **execution name**. In CI that is `ci-<run id>-<attempt>` or `quality-<run id>-<attempt>`. The command refuses a document that breaks its schema, and two results that would land on the same scenario, so nothing is silently replaced.
-3. **`dotnet aieval report`** (Microsoft.Extensions.AI.Evaluation.Console 10.11.0, pinned in `.config/dotnet-tools.json`) renders the store as HTML and as JSON.
+3. **`dotnet aieval report`** (Microsoft.Extensions.AI.Evaluation.Console 10.11.1, pinned in `.config/dotnet-tools.json`) renders the store as HTML and as JSON.
 
 ### What the report keeps
 
