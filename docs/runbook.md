@@ -12,7 +12,7 @@ Versions are pinned; the [version baseline](decisions/0001-version-baseline.md) 
 | Python | 3.15.2 | CI and the [version baseline](decisions/0001-version-baseline.md) |
 | uv | 0.13.7 | CI |
 | Aspire | AppHost SDK 13.6.5; CLI 13.6.x, optional | `apphost/Support.AppHost.csproj` |
-| `aieval` (Microsoft.Extensions.AI.Evaluation.Console) | 10.11.0, local tool | `.config/dotnet-tools.json` |
+| `aieval` (Microsoft.Extensions.AI.Evaluation.Console) | 10.11.1, local tool | `.config/dotnet-tools.json` |
 | Node.js and pnpm (the demo frontend; the AppHost needs them on `PATH`) | Node 26, pnpm 12.15.0 | `.node-version`, `frontend/package.json` |
 
 The main application packages (versions as locked; the full list and the reasoning are in [0001](decisions/0001-version-baseline.md)):
@@ -21,10 +21,10 @@ The main application packages (versions as locked; the full list and the reasoni
 | --- | --- | --- |
 | Microsoft Agent Framework | `Microsoft.Agents.AI` 1.28.0 (+ Workflows, Anthropic) | `agent-framework-core` 1.26.0 (+ `-anthropic`, `-devui` 1.0.0b261112) |
 | Web host | ASP.NET Core 11 | FastAPI 0.162.3, Uvicorn 0.54.0 |
-| Model SDK | `Anthropic` 13.8.0 | `anthropic` 2.8.0 |
+| Model SDK | `Anthropic` 13.14.0 | `anthropic` 2.8.0 |
 | Storage | `Microsoft.Data.Sqlite` 11.0.0 (pooled) | `sqlite3` (standard library) |
 | Telemetry | OpenTelemetry 1.21 | OpenTelemetry (locked in `uv.lock`) |
-| Evaluation (runner only) | `Microsoft.Extensions.AI.Evaluation` + `.Quality` + `.Reporting` 10.11.0 | `agent-framework-core` 1.26.0 |
+| Evaluation (runner only) | `Microsoft.Extensions.AI.Evaluation` + `.Quality` + `.Reporting` 10.11.1 | `agent-framework-core` 1.26.0 |
 
 NuGet packages are locked (`packages.lock.json`), Python is locked (`src/python/uv.lock`, `evaluations/python/uv.lock`), and so is the frontend (`frontend/pnpm-lock.yaml`). Docker is needed only for the frontend's screenshot tests.
 
