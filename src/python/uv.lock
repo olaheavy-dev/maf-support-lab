@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.15"
 
 [options]
@@ -21,7 +21,7 @@ wheels = [
 
 [[package]]
 name = "agent-framework-core"
-version = "1.26.0"
+version = "1.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "msgspec" },
@@ -32,14 +32,14 @@ dependencies = [
     { name = "regex" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/b0/632e1bd56c8d6202b146d81767ef3dc5dff0e25a05442aa0c571ac973612/agent_framework_core-1.26.0.tar.gz", hash = "sha256:7ecd792184c8e706220ea3994fba71aa422a3e8be396a510ec2c4dd014289bca", size = 827413, upload-time = "2026-11-12T18:25:08.694Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4e/8e/7eba76e3c227e773a3cf194f932fbf8b7cbdaf359ec6c8277c3f19bd868e/agent_framework_core-1.27.0.tar.gz", hash = "sha256:9d51aa65b87ac6e1cccba85398d1cadcbb462cda9f470c923bec0a0d62b85b38", size = 837033, upload-time = "2026-12-08T14:46:02.753Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/2a/5cc1d3b5274489355e57e273df3c5e330613a0b3e5498bd2bf6265500ed5/agent_framework_core-1.26.0-py3-none-any.whl", hash = "sha256:175b75f07e15d1bb7b6cea9cb35b965ac2528cd96e3eae8f791c85c48c7232b3", size = 889044, upload-time = "2026-11-12T18:25:48.022Z" },
+    { url = "https://files.pythonhosted.org/packages/14/5c/ea157687ea8d83aadee4b30c4fa9768b42344334a2e74d589dde1a0711e6/agent_framework_core-1.27.0-py3-none-any.whl", hash = "sha256:844a7c5ac604026c029014c3c3ce1f04a4c46a2e1d75ccf0bf7446df73b2203f", size = 898609, upload-time = "2026-12-08T14:46:33.087Z" },
 ]
 
 [[package]]
 name = "agent-framework-devui"
-version = "1.0.0b261112"
+version = "1.0.0b261208"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "agent-framework-core" },
@@ -48,9 +48,9 @@ dependencies = [
     { name = "opentelemetry-sdk" },
     { name = "uvicorn", extra = ["standard"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/63/4e/9e33cfadde769b0c1a2a72e5cf2217a4bdcff6d38a664a6e239bde51a154/agent_framework_devui-1.0.0b261112.tar.gz", hash = "sha256:4bcba09855695794c3fde901c06cd4d0b03e9781ae3c30350a443077ac5815d9", size = 378931, upload-time = "2026-11-12T18:25:12.184Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/70/b0/a4074954332e9a71b4631c8d2b127e10cfa6e9df523a5bd75a30a572602a/agent_framework_devui-1.0.0b261208.tar.gz", hash = "sha256:e8866cc0b11a43f826227f9255bc651c0d326c9d1b4d3cf0ed5dc82cacfdd831", size = 379417, upload-time = "2026-12-08T14:46:06.381Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cf/ff/b3de5be096006f4d158a80e411a25cb54efa2fc636ebfd477b29ab58f434/agent_framework_devui-1.0.0b261112-py3-none-any.whl", hash = "sha256:59e31d72d16538a148fc58ccf895dde62356b679d25d93ac92beed8005688607", size = 384072, upload-time = "2026-11-12T18:25:51.123Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/e1/99aeb1f4d1aab62f1ba7a3172cae71a054502a350b96eb864e86033a91fb/agent_framework_devui-1.0.0b261208-py3-none-any.whl", hash = "sha256:b68eff644f4d28680d5fc9fa343e4c97aa7a080c70e76ff4bff920c8000b689b", size = 384474, upload-time = "2026-12-08T14:46:36.065Z" },
 ]
 
 [[package]]
@@ -73,7 +73,7 @@ wheels = [
 
 [[package]]
 name = "anthropic"
-version = "2.8.0"
+version = "2.20.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -85,9 +85,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/e6/aabc3c266a0aaf38fa542648585741fce9616ba4cd034ddde74548f790a0/anthropic-2.8.0.tar.gz", hash = "sha256:d34e389ba0544cd64e033eb7475f46cc1ac6f2a388cdcd472b33ad4ac29ef40c", size = 1976933, upload-time = "2026-11-10T16:33:19.38Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/30/719b9a853c690db065999043646ad7e26bd45d5639ea2f17bb2c70393c54/anthropic-2.20.0.tar.gz", hash = "sha256:ccea8215a31c3bf5d81eb583c68a4017e1508cb605d2462f65a5cc41ea2d0281", size = 2336077, upload-time = "2026-12-10T18:10:40.079Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/96/8e/f8ef271dcbe3b187879b660c129ee36ef655c7b878f6878460891d9b2a26/anthropic-2.8.0-py3-none-any.whl", hash = "sha256:76ad332e2d500fc54d0112cf100544ad1a7605e71e092b98d9eb664d2b66e283", size = 2456925, upload-time = "2026-11-10T16:33:21.388Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/e3/65da88f8df1e30b7089f6109f56277b88ab68c58eccfdcd0c784a9fec4b2/anthropic-2.20.0-py3-none-any.whl", hash = "sha256:0aeaf59a2136432f2eb56cb99c4567c0e3fb1f844f6a6809fa4b49ab562f88f9", size = 3068657, upload-time = "2026-12-10T18:10:38.574Z" },
 ]
 
 [[package]]
@@ -856,9 +856,9 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "agent-framework-anthropic", specifier = "==1.0.0b261112" },
-    { name = "agent-framework-core", specifier = "==1.26.0" },
-    { name = "agent-framework-devui", specifier = "==1.0.0b261112" },
-    { name = "anthropic", specifier = "==2.8.0" },
+    { name = "agent-framework-core", specifier = "==1.27.0" },
+    { name = "agent-framework-devui", specifier = "==1.0.0b261208" },
+    { name = "anthropic", specifier = "==2.20.0" },
     { name = "fastapi", specifier = "==0.162.3" },
     { name = "jsonschema", specifier = "==4.26.0" },
     { name = "opentelemetry-exporter-otlp-proto-grpc", specifier = "==1.45.2" },
