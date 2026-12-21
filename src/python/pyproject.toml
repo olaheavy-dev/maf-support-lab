@@ -15,7 +15,7 @@ dependencies = [
     "agent-framework-devui==1.0.0b261208",
     "fastapi==0.162.3",
     "jsonschema==4.26.0",
-    "uvicorn==0.55.0",
+    "uvicorn==0.56.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
     # OTLP over gRPC to Aspire (the owner's choice; brings grpcio, which ships a cp315 wheel).
