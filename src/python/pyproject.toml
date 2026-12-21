@@ -15,20 +15,20 @@ dependencies = [
     "agent-framework-devui==1.0.0b261112",
     "fastapi==0.162.3",
     "jsonschema==4.26.0",
-    "uvicorn==0.54.0",
-    "pydantic==2.14.3",
-    "pydantic-settings==2.16.3",
+    "uvicorn==0.55.0",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
     # OTLP over gRPC to Aspire (the owner's choice; brings grpcio, which ships a cp315 wheel).
     "opentelemetry-exporter-otlp-proto-grpc==1.45.2",
 ]
 
 [dependency-groups]
 dev = [
-    "httpx==0.28.1",
-    "httpx2==2.16.2",
+    "httpx==0.29.0",
+    "httpx2==2.18.0",
     "pyright==1.1.414",
     "pytest==9.2.0",
-    "ruff==0.17.5",
+    "ruff==0.17.6",
 ]
 
 [build-system]
