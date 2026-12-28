@@ -28,11 +28,11 @@ dev = [
     "httpx2==2.18.1",
     "pyright==1.1.414",
     "pytest==9.2.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14"]
+requires = ["uv_build>=0.13.7,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv]
