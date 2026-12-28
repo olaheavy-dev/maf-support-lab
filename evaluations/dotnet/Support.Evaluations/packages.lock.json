@@ -36,32 +36,42 @@
           "Microsoft.ML.Tokenizers": "2.0.0"
         }
       },
+      "Microsoft.Extensions.AI": {
+        "type": "Direct",
+        "requested": "[10.11.1, )",
+        "resolved": "10.11.1",
+        "contentHash": "VaQmPXuKSnHcv1tVDAWUx/MDahzTK43ozkurbhGcKMR4BnEA41ktF+fSO+aZNQGcgQg2KYI7D5ca3dTzlrO9/A==",
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.11.1",
+          "System.Numerics.Tensors": "10.0.13"
+        }
+      },
       "Microsoft.Extensions.AI.Evaluation": {
         "type": "Direct",
-        "requested": "[10.11.0, )",
-        "resolved": "10.11.0",
-        "contentHash": "bCGBQzk+8HtfwKx8prJUloncDonqNWBIijhoieArgSg0WzJAgGNoDhG1f698mvEdNd7DFoZEoSjZz7PKxB8Evg==",
+        "requested": "[10.11.1, )",
+        "resolved": "10.11.1",
+        "contentHash": "YpxsdXhjUA4Q45YeXU0fh2NuetNqE1OlcNSKGUAIYMsA6/UyB8UAdqIIDx3f8+64j7Vt2l3knhahNe5r+TaqYQ==",
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.11.0"
+          "Microsoft.Extensions.AI.Abstractions": "10.11.1"
         }
       },
       "Microsoft.Extensions.AI.Evaluation.Quality": {
         "type": "Direct",
-        "requested": "[10.11.0, )",
-        "resolved": "10.11.0",
-        "contentHash": "n78G6Oyj2dsQJ9QQUCLY4xX+iluo7YZr0AzwFKXKL9nwliw7BlDku06w6wrE6QW4Ai5s/goYTRIsxKw3qs4tmw==",
+        "requested": "[10.11.1, )",
+        "resolved": "10.11.1",
+        "contentHash": "zZ9x6JMyXSOwTpxaL0MfLtACMCJcqpD1s9UJJ/5ky/CDByvuqxZL2/OhwKfeDqAGawlUP4ndakP7HLTCECvcSQ==",
         "dependencies": {
-          "Microsoft.Extensions.AI.Evaluation": "10.11.0"
+          "Microsoft.Extensions.AI.Evaluation": "10.11.1"
         }
       },
       "Microsoft.Extensions.AI.Evaluation.Reporting": {
         "type": "Direct",
-        "requested": "[10.11.0, )",
-        "resolved": "10.11.0",
-        "contentHash": "9i7OJKD4JVfKdXFTD5CdzbHbhNKDmfCnpSnu9mvK6gJDQ1BZqupWayRgUEX1aAfo4CYDjAvZxFmXhmxgkAfSsQ==",
+        "requested": "[10.11.1, )",
+        "resolved": "10.11.1",
+        "contentHash": "bK0EDlGJQrFgtYJKcNGjSRo/oRWS6SYJTCVAT6TiQ6kbnmVpzBGZlxRvo+Ja6UWU41iyVeM1LMci8fcTCtGyvQ==",
         "dependencies": {
-          "Microsoft.Extensions.AI": "10.11.0",
-          "Microsoft.Extensions.AI.Evaluation": "10.11.0"
+          "Microsoft.Extensions.AI": "10.11.1",
+          "Microsoft.Extensions.AI.Evaluation": "10.11.1"
         }
       },
       "Google.Protobuf": {
@@ -98,8 +108,8 @@
       },
       "Microsoft.Extensions.AI.Abstractions": {
         "type": "Transitive",
-        "resolved": "10.11.0",
-        "contentHash": "h4DX/TdJU4fk1GGaf19n6Kujkj6VXbGeL4UEOsQ8+ZJC5fVApPauokCtvBP684BYbczUYZQNfo1mbmyHG4WVSg=="
+        "resolved": "10.11.1",
+        "contentHash": "LcfA+SF7/GYZcI/XIC6WW17g7xytFvMQOzlBvbK5rvcltQKYXqnX47WaE/tvFqNm2GQtqhWnG/EkJC+T5PBKMw=="
       },
       "Microsoft.Extensions.Compliance.Abstractions": {
         "type": "Transitive",
@@ -139,16 +149,6 @@
         "type": "Transitive",
         "resolved": "10.0.13",
         "contentHash": "E4JC7KcY4j1yx9uy8tVsHlGThnwLdUWtUz6aLHCqbN/jbtwbwbZgnVEF9atUr/7ynFCbo8Rbij056Y9bWM9ALg=="
-      },
-      "Microsoft.Extensions.AI": {
-        "type": "CentralTransitive",
-        "requested": "[10.11.0, )",
-        "resolved": "10.11.0",
-        "contentHash": "PtgeWqaC3gQ8/saMgkUiwKeqCBPfDOcjfqDLcXtwJI//pu79gYZqUMPOh7/bFdFWcJihP/rWq9sgQd2xQtEP0A==",
-        "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.11.0",
-          "System.Numerics.Tensors": "10.0.13"
-        }
       }
     }
   }
