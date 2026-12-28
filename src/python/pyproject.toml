@@ -8,9 +8,9 @@ dependencies = [
     # Microsoft Agent Framework: core plus the specific integration, not the meta-package (docs/decisions/0001).
     "agent-framework-core==1.29.0",
     # Prerelease, unavoidable: the only MAF Claude integration for Python (docs/decisions/0001).
-    "agent-framework-anthropic==1.0.0b261112",
+    "agent-framework-anthropic==1.0.0b261215",
     # Latest 2.x: agent-framework-anthropic requires anthropic>=1.11,<3.
-    "anthropic==2.20.0",
+    "anthropic==2.23.0",
     # Prerelease, unavoidable (no stable release): DevUI, mounted in development only (docs/decisions/0001).
     "agent-framework-devui==1.0.0b261208",
     "fastapi==0.162.3",
